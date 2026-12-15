@@ -1,0 +1,53 @@
+2026-06-27 21:38:53,347 - app.main - INFO - Starting Restaurant Management System v1.0.0
+2026-06-27 21:38:53,348 - app.main - INFO - Environment: DEVELOPMENT
+2026-06-27 21:38:53,348 - app.main - INFO - Database: localhost:5432/restaurant_management
+2026-06-27 21:38:54,943 - app.main - INFO - Starting Restaurant Management System v1.0.0
+2026-06-27 21:38:54,944 - app.main - INFO - Environment: DEVELOPMENT
+2026-06-27 21:38:54,944 - app.main - INFO - Database: localhost:5432/restaurant_management
+2026-06-27 21:39:04,199 - app.main - INFO - Shutting down application
+2026-06-27 21:39:08,863 - app.main - INFO - Starting Restaurant Management System v1.0.0
+2026-06-27 21:39:08,864 - app.main - INFO - Environment: DEVELOPMENT
+2026-06-27 21:39:08,864 - app.main - INFO - Database: localhost:5432/restaurant_management
+2026-06-27 21:39:14,477 - app.main - INFO - GET / - 127.0.0.1
+2026-06-27 21:39:14,479 - app.main - INFO - Response: 200
+2026-06-27 21:39:14,608 - app.main - INFO - GET /favicon.ico - 127.0.0.1
+2026-06-27 21:39:14,609 - app.main - INFO - Response: 404
+2026-06-27 21:39:23,764 - app.main - INFO - GET / - 127.0.0.1
+2026-06-27 21:39:23,766 - app.main - INFO - Response: 200
+2026-06-27 21:39:39,797 - app.main - INFO - GET / - 127.0.0.1
+2026-06-27 21:39:39,802 - app.main - INFO - Response: 200
+2026-06-27 21:39:39,918 - app.main - INFO - GET /favicon.ico - 127.0.0.1
+2026-06-27 21:39:39,921 - app.main - INFO - Response: 404
+2026-06-27 21:41:06,842 - app.main - INFO - GET /api/docs - 127.0.0.1
+2026-06-27 21:41:06,846 - app.main - INFO - Response: 200
+2026-06-27 21:41:07,583 - app.main - INFO - GET /api/openapi.json - 127.0.0.1
+2026-06-27 21:41:07,768 - app.main - INFO - Response: 200
+2026-06-27 21:42:06,648 - app.main - INFO - GET / - 127.0.0.1
+2026-06-27 21:42:06,650 - app.main - INFO - Response: 200
+2026-06-27 21:42:06,705 - app.main - INFO - GET /favicon.ico - 127.0.0.1
+2026-06-27 21:42:06,709 - app.main - INFO - Response: 404
+2026-06-27 21:50:09,054 - app.main - INFO - GET /api/health - 127.0.0.1
+2026-06-27 21:50:09,059 - app.main - INFO - Response: 200
+2026-06-27 21:50:11,524 - app.main - INFO - GET /api/health - 127.0.0.1
+2026-06-27 21:50:11,528 - app.main - INFO - Response: 200
+2026-06-27 21:50:21,098 - app.main - INFO - POST /api/v1/auth/login - 127.0.0.1
+2026-06-27 21:50:21,102 - app.main - INFO - Response: 401
+2026-06-27 21:50:22,895 - app.main - INFO - POST /api/v1/auth/login - 127.0.0.1
+2026-06-27 21:50:22,900 - app.main - INFO - Response: 401
+2026-06-27 21:50:23,681 - app.main - INFO - POST /api/v1/auth/login - 127.0.0.1
+2026-06-27 21:50:23,686 - app.main - INFO - Response: 401
+2026-06-27 21:50:35,706 - app.main - INFO - POST /api/v1/auth/logout - 127.0.0.1
+2026-06-27 21:50:35,710 - app.main - INFO - Response: 401
+2026-06-27 21:50:36,932 - app.main - INFO - POST /api/v1/auth/logout - 127.0.0.1
+2026-06-27 21:50:36,936 - app.main - INFO - Response: 401
+2026-06-27 21:50:37,703 - app.main - INFO - POST /api/v1/auth/logout - 127.0.0.1
+2026-06-27 21:50:37,706 - app.main - INFO - Response: 401
+2026-06-27 23:44:54,000 - app.main - INFO - GET / - 127.0.0.1
+2026-06-27 23:44:54,021 - app.main - INFO - Response: 200
+2026-06-27 23:50:57,442 - app.main - INFO - Starting Restaurant Management System v1.0.0
+2026-06-27 23:50:57,442 - app.main - INFO - Environment: DEVELOPMENT
+2026-06-27 23:50:57,442 - app.main - INFO - Database: localhost:5432/restaurant_management
+2026-06-27 23:51:08,830 - app.main - INFO - GET /api/docs - 127.0.0.1
+2026-06-27 23:51:08,837 - app.main - INFO - Response: 200
+2026-06-27 23:51:09,234 - app.main - INFO - GET /api/openapi.json - 127.0.0.1
+2026-06-27 23:51:09,381 - app.main - INFO - Response: 200

@@ -1,0 +1,66 @@
+name: restaurant_management
+description: Restaurant & Hotel Management System - Mobile & Tablet App
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.4.9
+
+  # Routing
+  go_router: ^12.1.3
+
+  # Networking
+  dio: ^5.4.0
+  web_socket_channel: ^2.4.0
+
+  # Storage
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^9.0.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Utilities
+  intl: ^0.18.1
+  cached_network_image: ^3.3.1
+  connectivity_plus: ^5.0.2
+
+  # UI
+  fl_chart: ^0.65.0
+  badges: ^3.1.2
+  shimmer: ^3.0.0
+
+  # PDF & Printing (receipts/invoices)
+  printing: ^5.12.0
+  pdf: ^3.10.7
+
+  # Media
+  image_picker: ^1.0.7
+  permission_handler: ^11.2.0
+
+  # Code generation support
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.7
+  riverpod_generator: ^2.3.9
+  freezed: ^2.4.5
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
